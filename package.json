@@ -79,7 +79,8 @@
     "ip-address": "10.7.4",
     "zod": "4.6.6",
     "postcss-selector-parser": "7.1.7",
-    "handlebars": "4.7.10"
+    "handlebars": "4.7.10",
+    "tar": "8.0.2"
   },
   "dependencies": {
     "@xmldom/xmldom": "^0.9.12",
